@@ -1,0 +1,188 @@
+item,value,unit,source
+pnw_close_2026_12_18,98.59,usd,Nasdaq historical (PNW)
+pnw_close_2026_11_03,107.74,usd,Nasdaq historical (PNW)
+xlu_close_2026_11_03,43.42,usd,Nasdaq historical (XLU)
+xlu_close_2026_12_18,42.97,usd,Nasdaq historical (XLU)
+shares_2026_10_28,121201207,shares,PNW Q3 2026 10-Q cover (dei)
+fwd_atm_shares,10647335,shares,PNW Q3 2026 10-Q Note 13 (ATM forwards outstanding 30 Sep 2026)
+fwd_atm_value_m,1040.234,usd_m,PNW Q3 2026 10-Q Note 13
+fwd_2026atm_shares,8447920,shares,PNW Q3 2026 10-Q Note 13
+fwd_2026atm_value_m,842.058,usd_m,PNW Q3 2026 10-Q Note 13
+fwd_feb2024_initial_shares,11240601,shares,PNW Q3 2026 10-Q Note 13
+fwd_feb2024_settled_shares,6814251,shares,PNW Q3 2026 10-Q Note 13 (5377115+243186+1193950)
+fwd_feb2024_initial_price,64.51,usd,PNW Q3 2026 10-Q Note 13
+fwd_oct2026_value_m,90,usd_m,PNW Q3 2026 10-Q Note 13 (forward effective 5 Oct 2026)
+aps_ni_common_2023,547.337,usd_m,PNW/APS 2025 10-K APS income statement
+aps_ni_common_2024,641.925,usd_m,PNW/APS 2025 10-K APS income statement
+aps_ni_common_2025,667.315,usd_m,PNW/APS 2025 10-K APS income statement
+aps_equity_2022,6941.726,usd_m,APS shareholder equity YE2022 = total equity 7052.955 less NCI 111.229 (2025 10-K APS equity statement)
+aps_equity_2023,7241.938,usd_m,APS YE2023 = 7349.136 less NCI 107.198 (2025 10-K)
+aps_equity_2024,8273.165,usd_m,APS total shareholder equity YE2024 (2025 10-K balance sheet)
+aps_equity_2025,8881.638,usd_m,APS total shareholder equity YE2025 (2025 10-K balance sheet)
+aps_equity_2026_09_30,9500,usd_m,PNW Q3 2026 10-Q liquidity section ('approximately $9.5 billion')
+pnw_ni_common_2025,617,usd_m,PNW XBRL NetIncomeLossAvailableToCommonStockholdersBasic FY2025
+pnw_equity_2025,7046,usd_m,PNW XBRL StockholdersEquity 31 Dec 2025
+allowed_roe_2023,8.9,pct,2019 rate case: 8.7% set Oct 2021; Court of Appeals (7 Mar 2023) vacated 20bp reduction -> 8.9%
+allowed_roe_2024,9.55,pct,2022 rate case (ACC 22 Feb 2024; rates from 8 Mar 2024)
+allowed_roe_2025,9.55,pct,2022 rate case
+allowed_roe_2026,9.55,pct,2022 rate case
+allowed_roe_2027,9.50,pct,2025 rate case (ACC 17 Dec 2026; 8-K 18 Dec 2026)
+eps_guide_2026_low,5.05,usd,PNW Q3 2026 call (3 Nov 2026)
+eps_guide_2026_high,5.25,usd,PNW Q3 2026 call (3 Nov 2026)
+eps_guide_2024_original_low,4.60,usd,PNW release 27 Feb 2024 (weather-normalized)
+eps_guide_2024_original_high,4.80,usd,PNW release 27 Feb 2024
+lt_eps_growth_low,5,pct,PNW November 2026 investor deck (8-K 6 Nov 2026): 5%-7% off original 2024 midpoint
+lt_eps_growth_high,7,pct,PNW November 2026 investor deck
+weather_2026_pretax_m,73,usd_m,PNW November 2026 investor deck (2026 gross margin effects of weather)
+aps_tax_rate_2025_effective,15.58,pct,APS 2025 income taxes 125.919 / pretax 808.346 (2025 10-K)
+statutory_combined_tax,24.87,pct,21% federal plus 4.9% Arizona net of federal benefit (0.21 + 0.049 x 0.79)
+street_eps_2026,5.02,usd,Seeking Alpha consensus (19 Dec 2026)
+street_eps_2027,5.61,usd,Seeking Alpha consensus (19 Dec 2026)
+street_eps_2028,6.21,usd,Seeking Alpha consensus (19 Dec 2026)
+street_target_avg,107.97,usd,Seeking Alpha (19 Analysts; low 89 high 123)
+rate_case_net_rev_m,370.4,usd_m,8-K 18 Dec 2026
+rate_case_base_rev_m,453.4,usd_m,8-K 18 Dec 2026
+request_total_rev_m,691.6,usd_m,APS rejoinder 11 May 2026 (Q3 10-Q)
+request_fvi_component_m,89,usd_m,November 2026 deck: Fair Value Increment component of request at 0.90%
+request_fvi_pct,0.90,pct,APS rebuttal/rejoinder
+fvi_2024_pct,0.25,pct,2022 rate case
+fvi_2026_pct,0.0,pct,2025 rate case
+capex_2026_m,2600,usd_m,Q3 2026 10-Q
+capex_2027_m,2650,usd_m,Q3 2026 10-Q
+capex_2028_m,2700,usd_m,Q3 2026 10-Q
+pnw_equity_plan_2026_2028_low_m,1000,usd_m,November 2026 deck
+pnw_equity_plan_2026_2028_high_m,1200,usd_m,November 2026 deck
+pnw_equity_priced_m,920,usd_m,November 2026 deck (~$920M priced under forwards through Oct 2026)
+dps_annualized_2025,3.64,usd,November 2026 deck
+ust10_2021_10_06,1.53,pct,US Treasury par yield curve
+ust10_2024_02_22,4.33,pct,US Treasury par yield curve
+ust10_2025_06_13,4.41,pct,US Treasury par yield curve
+ust10_2026_12_17,4.99,pct,US Treasury par yield curve
+ust10_2026_12_18,4.98,pct,US Treasury par yield curve
+allowed_roe_2021_decision,8.7,pct,ACC 6 Oct 2021 (S&P Global; Utility Dive)
+requested_roe_2025_case,10.70,pct,APS application 13 Jun 2025
+aps_operating_revenue_2025_m,5339.939,usd_m,PNW/APS 2025 10-K APS income statement
+aps_da_2025_m,915.275,usd_m,PNW/APS 2025 10-K APS income statement
+acc_rate_base_2024_bn,12.2,usd_bn,PNW November 2026 deck slide 21 (end of year, unadjusted ACC jurisdictional)
+acc_rate_base_2025_bn,13.3,usd_bn,PNW November 2026 deck slide 21 (end of year, unadjusted)
+acc_rate_base_2028_bn,15.7,usd_bn,PNW November 2026 deck slide 21 (projected; excludes CWIP)
+acc_rate_base_approved_2024_order_bn,10.36,usd_bn,PNW November 2026 deck slide 21 (current approved ACC rate base; test year to 6/30/2022 plus PTYP to 6/30/2023)
+request_ocrb_bn,12.5,usd_bn,Q3 2026 10-Q Note 7 (2025 case: test year 2024 plus PTYP through 31 Dec 2025; final not verified)
+cwip_2028_low_bn,2.7,usd_bn,PNW November 2026 deck slide 21 footnote (CWIP excluded from 2028 guidance)
+cwip_2028_high_bn,3.2,usd_bn,PNW November 2026 deck slide 21 footnote
+keybanc_eps_2028,6.13,usd,KeyBanc via Investing.com 9 Dec 2026 (secondary)
+keybanc_target,113,usd,KeyBanc via Investing.com 9 Dec 2026 (secondary)
+xlu_close_2026_11_06,43.13,usd,Nasdaq historical (XLU)
+pnw_close_2026_11_06,104.22,usd,Nasdaq historical (PNW); MarketScreener matches
+xlu_close_2026_12_16,41.96,usd,Nasdaq historical (XLU)
+pnw_close_2026_12_16,98.71,usd,Nasdaq historical (PNW)
+request_equity_ratio,52.35,pct,APS application 13 Jun 2025 (final capital structure not verified)
+request_wacc,7.63,pct,APS application 13 Jun 2025 at 10.70% ROE
+mp_cap_cumulative_pct,10,pct,Marquez Peterson amendment (failed 4-1) capping cumulative ARAM increases over five years (Arizona Capitol Times 18 Dec 2026)
+uns_gas_aram_request_pct,7.7,pct,UNS Gas first ARAM revenue request (AZ Luminaria 18 Nov 2026); effective April 2027 if approved
+keybanc_earned_roe_now,8.1,pct,KeyBanc via Investing.com 9 Dec 2026 (secondary)
+keybanc_earned_roe_2030,9.3,pct,KeyBanc via Investing.com 9 Dec 2026 (secondary)
+acc_equity_layer_2024_order,51.93,pct,PNW November 2026 deck slide 21 (current approved ACC equity layer)
+aps_fuel_pp_2025_m,1933.420,usd_m,PNW/APS 2025 10-K APS income statement
+aps_om_2025_m,1177.089,usd_m,PNW/APS 2025 10-K APS income statement
+pnw_ltd_noncurrent_2025_m,9205.676,usd_m,PNW XBRL LongTermDebtNoncurrent FY2025
+pnw_ltd_current_2025_m,600.0,usd_m,PNW XBRL LongTermDebtCurrent FY2025
+pnw_st_borrowings_2025_m,757.005,usd_m,PNW XBRL ShortTermBorrowings FY2025
+pnw_equity_2024_m,6754.311,usd_m,PNW XBRL StockholdersEquity FY2024
+pnw_interest_2025_m,421.968,usd_m,PNW XBRL InterestExpenseNonoperating FY2025
+aps_ltd_2025_m,7889.940,usd_m,APS 2025 10-K balance sheet (long-term debt less current maturities)
+aps_ltd_current_2025_m,250.0,usd_m,APS 2025 10-K balance sheet
+aps_st_borrowings_2025_m,507.305,usd_m,APS 2025 10-K balance sheet
+aps_interest_charges_2025_m,379.468,usd_m,APS 2025 10-K income statement
+pnw_convert_m,525,usd_m,Q3 2026 10-Q: 4.75% convertible senior notes due 15 Jun 2027
+pnw_convert_price,92.30,usd,Q3 2026 10-Q: initial conversion price (10.8338 shares per $1000)
+pnw_parent_opex_2025_m,9.667,usd_m,PNW 2025 10-K Schedule I (condensed parent statements)
+pnw_parent_interest_2025_m,90.233,usd_m,PNW 2025 10-K Schedule I
+pnw_parent_tax_benefit_2025_m,19.193,usd_m,PNW 2025 10-K Schedule I
+pnw_parent_equity_in_subs_2025_m,699.155,usd_m,PNW 2025 10-K Schedule I
+pnw_parent_st_debt_2025_m,249.7,usd_m,PNW 2025 10-K Schedule I balance sheet
+pnw_parent_ltd_current_2025_m,350.0,usd_m,PNW 2025 10-K Schedule I balance sheet
+pnw_parent_ltd_2025_m,1315.736,usd_m,PNW 2025 10-K Schedule I balance sheet
+ferc_rate_base_2025_bn,2.8,usd_bn,PNW November 2026 deck slide 21
+ferc_rate_base_2028_bn,4.0,usd_bn,PNW November 2026 deck slide 21
+street_eps_2029,6.70,usd,Seeking Alpha consensus (19 Dec 2026)
+street_eps_2030,7.17,usd,Seeking Alpha consensus (19 Dec 2026)
+maricopa_median_hh_income_2025,92169,usd,Census data.census.gov profile, ACS 2025 1-year (S1901)
+eno_authorized_roe,9.35,pct,Entergy 2025 10-K (Entergy New Orleans FRP)
+eno_earned_2022_ty,7.34,pct,Entergy 2025 10-K (ENO 2022 test year electric earned ROE)
+eno_earned_2023_ty,8.66,pct,Entergy 2025 10-K (ENO 2023 test year electric, without rate change)
+ell_earned_2022_ty,8.33,pct,Entergy 2025 10-K (ELL 2022 test year)
+ell_target_2024,9.7,pct,Entergy 2025 10-K (ELL midpoint from 2024 settlement)
+ell_earned_2024_ty,9.98,pct,Entergy 2025 10-K (ELL 2024 test year; has transmission and distribution recovery mechanisms)
+aps_afudc_equity_2025_m,61.146,usd_m,APS 2025 10-K income statement (allowance for equity funds used during construction)
+ell_2022_revenue_need_m,70.7,usd_m,Entergy 2025 10-K (ELL 2022 evaluation; cap held base rider increase to 4.9)
+ell_2022_capped_increase_m,4.9,usd_m,Entergy 2025 10-K
+ell_2024_credit_m,31.9,usd_m,Entergy 2025 10-K (2024 test year earned above allowed; credited Sep-Oct 2025)
+residential_bill_before_m,183.34,usd,Trend & Ticker reading of the ACC notice (average residential bill before)
+residential_bill_after_m,205.32,usd,Trend & Ticker reading of the ACC notice (at the recommended level)
+pnw_shares_out_2026_10_28_m,121.201207,m_shares,PNW Q3 2026 10-Q cover (outstanding 28 Oct 2026)
+fwd_feb2024_remaining_m,4.42635,m_shares,PNW Q3 2026 10-Q Note 13 (11,240,601 less settlements 5,377,115 + 243,186 + 1,193,950; maturity 31 Dec 2026)
+fwd_feb2024_price,62.82,usd,PNW Q3 2026 10-Q Note 13 (latest settlement price; initial 64.51 subject to adjustment)
+fwd_atm2024_m,0.552833,m_shares,PNW Q3 2026 10-Q Note 13 (matures Dec 2026)
+fwd_atm2025_m,1.646582,m_shares,PNW Q3 2026 10-Q Note 13 (matures Dec 2026 to Feb 2027)
+fwd_atm2026_m,8.44792,m_shares,PNW Q3 2026 10-Q Note 13 (matures Jul 2027 to Sep 2028; $842.058m)
+fwd_oct2026_usd_m,90,usd_m,PNW Q3 2026 10-Q Note 13 (third 2026 ATM forward 5 Oct 2026; matures 2 Oct 2028)
+pnw_cfo_2025_m,1805.1,usd_m,PNW XBRL NetCashProvidedByUsedInOperatingActivities FY2025
+pnw_profit_loss_2025_m,631.6,usd_m,PNW XBRL ProfitLoss FY2025 (incl. noncontrolling)
+pnw_da_2025_m,969.6,usd_m,PNW XBRL DepreciationDepletionAndAmortization FY2025
+pnw_deferred_tax_2025_m,-50.9,usd_m,PNW XBRL DeferredIncomeTaxExpenseBenefit FY2025
+pnw_ffo_debt_target_low,14,pct,PNW September 2026 investor deck credit slide (target PNW FFO/Debt 14%-16%; midpoint >100bps above Moody's threshold)
+pnw_ffo_debt_target_high,16,pct,PNW September 2026 investor deck credit slide
+pnw_dps_quarterly_2026,0.91,usd,PNW XBRL CommonStockDividendsPerShareDeclared H1 2026 1.82 (0.91 a quarter; 2025 full year 3.61)
+pnw_dps_quarterly_prior,0.895,usd,PNW XBRL H1 2025 1.79
+aps_weather_2025_vs_normal_pretax_m,21,usd_m,PNW Q4 2025 earnings deck slide 24 (2025 total weather impact vs normal; 10-year rolling average 2014-2023)
+pnw_2026_original_guidance_low,4.55,usd,PNW Q4 2025 earnings release 25 Feb 2026 (weather-normalized)
+pnw_2026_original_guidance_high,4.75,usd,PNW Q4 2025 earnings release 25 Feb 2026
+aps_cwip_2024_m,1592.659,usd_m,PNW 2025 10-K balance sheet (construction work in progress)
+aps_cwip_2025_m,1649.542,usd_m,PNW 2025 10-K balance sheet
+ferc_rate_base_2024_bn,2.47,usd_bn,PNW Q4 2025 earnings deck (approved FERC rate base effective 1 Jun 2025, test year 2024)
+ferc_rate_base_2025_test_bn,2.81,usd_bn,PNW September 2026 deck (approved FERC rate base effective 1 Jun 2026, test year 2025)
+ferc_equity_layer,52.28,pct,PNW Q4 2025 earnings deck (FERC equity layer)
+ferc_allowed_roe,10.75,pct,PNW Q4 2025 earnings deck
+acc_2024_order_test_year_note,0,flag,2024 order: test year to 30 Jun 2022 with plant through 30 Jun 2023 (deck); 12.5bn request: test year 2024 plus plant through Dec 2025 (10-K)
+aps_debt_2024_m,7830.778,usd_m,APS 2025 10-K balance sheet: LTD 7190.878 + current 300 + short-term 339.9
+aps_debt_2025_m,8647.245,usd_m,APS 2025 10-K balance sheet: LTD 7889.940 + current 250 + short-term 507.305
+aps_debt_2026_09_m,9338.140,usd_m,APS Q3 2026 10-Q balance sheet: LTD 8873.390 + current 300 + short-term 164.750
+aps_embedded_debt_request_pct,4.26,pct,APS 2025 rate case application (test year 2024)
+pnw_eps_9m_2026,5.20,usd,PNW Q3 2026 earnings release (nine-month diluted EPS)
+pnw_q4_2025_ni_m,15.4,usd_m,PNW Q4 2025 earnings release (Q4 net income to common $15.4m, $0.13 a share)
+pnw_q4_2025_eps,0.13,usd,PNW Q4 2025 earnings release
+aps_q4_2025_weather_pretax_m,-16,usd_m,PNW Q4 2025 earnings deck slide 24 (Q4 2025 weather vs normal)
+pnw_q3_2026_diluted_shares_m,124.339,m_shares,PNW Q3 2026 earnings release
+uns_aram_request_m,6.07444,usd_m,UNS Gas 2026 ARAM filing Worksheet A1 line 20 (non-fuel revenue increase)
+uns_aram_base_m,78.719,usd_m,UNS Gas 2026 ARAM filing Worksheet A1 line 21 (revenue requirement from last full rate case)
+uns_aram_earned_roe,6.97,pct,UNS Gas 2026 ARAM filing Worksheet A1 line 22 (test year to 30 Jun 2026)
+uns_aram_authorized_roe,9.61,pct,UNS Gas 2026 ARAM filing (Decision No. 81653)
+psa_balance_2025_12_m,149.068,usd_m,PNW Q3 2026 10-Q (deferred fuel regulatory asset, beginning of 2026)
+psa_balance_2026_09_m,-93.848,usd_m,PNW Q3 2026 10-Q (liability at 30 Sep 2026)
+aps_maturities_2026_m,250,usd_m,PNW 2025 10-K long-term debt note (APS principal payments)
+aps_maturities_2027_m,300,usd_m,PNW 2025 10-K
+aps_maturities_2028_m,0,usd_m,PNW 2025 10-K
+aps_maturities_2029_m,568.975,usd_m,PNW 2025 10-K (includes $164m variable-rate pollution control bonds)
+aps_maturities_2030_m,0,usd_m,PNW 2025 10-K
+aps_ltd_total_2025_m,8193.975,usd_m,PNW 2025 10-K (APS total long-term debt principal)
+aps_test_year_debt_cost_2022ty,3.85,pct,Geisler direct testimony June 2025 (last rate case test-year cost of debt)
+aps_test_year_debt_cost_2024ty,4.25,pct,Geisler direct testimony June 2025 (2024 test-year cost of debt)
+aps_new_debt_plan_2026_2028_low_m,2600,usd_m,PNW September 2026 deck (APS debt net of maturities)
+aps_new_debt_plan_2026_2028_high_m,2900,usd_m,PNW September 2026 deck
+aps_typical_res_bill_increase_proposed_usd,20,usd_month,APS rate case FAQ (aps.com): ~$20/month for a typical 1000 kWh home if approved as proposed
+aps_proposed_increase_pct,14.69,pct,KJZZ 1 Dec 2026 (APS sought a 14.69% overall increase)
+aps_approved_net_retail_change_pct,9,pct,APS newsroom 18 Dec 2026 (roughly 9% net change to total retail revenue)
+uns_gas_aram_res_usd_month,2.25,usd_month,UniSource ARAM bill insert (Sept 2026): about $2.25/month typical residential
+sd_2day_rel_2026h2,1.08,pct_points,SD of PNW-minus-peers 2-day moves over 112 windows of Nasdaq daily closes 10 Jul-18 Dec 2026 (series not stored; rerun from Nasdaq historical)
+sd_1day_rel_all_2026h2,0.78,pct_points,SD of PNW minus 15 peers 1-day moves, Nasdaq daily closes 1 Jul-18 Dec 2026 (series not stored)
+sd_1day_rel_west_2026h2,0.87,pct_points,same vs western peers IDA POR XEL AVA
+sd_2day_rel_west_2026h2,1.21,pct_points,same vs western peers, 2-day
+pnw_cfo_2025_m,1805.095,usd_m,PNW 2025 10-K cash flow statement (SEC XBRL NetCashProvidedByUsedInOperatingActivities)
+pnw_ltd_noncurrent_2025_m,9205.676,usd_m,PNW 2025 10-K balance sheet (SEC XBRL LongTermDebtNoncurrent)
+pnw_ltd_current_2025_m,600,usd_m,PNW 2025 10-K balance sheet (SEC XBRL LongTermDebtCurrent)
+pnw_st_borrowings_2025_m,757.005,usd_m,PNW 2025 10-K balance sheet (SEC XBRL ShortTermBorrowings)
+pnw_dps_quarterly_2026,0.91,usd,PNW declared quarterly dividend (prior 0.895)
+pnw_dps_quarterly_prior,0.895,usd,PNW prior quarterly dividend
+pnw_dps_quarterly_2026,0.925,usd,PNW dividend raised Oct 21 2026 to 0.925 a quarter (indicated 3.70 a year; Business Wire)
+pnw_dps_quarterly_prior,0.91,usd,PNW quarterly dividend before the Oct 2026 raise

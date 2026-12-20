@@ -1,0 +1,12 @@
+year,aps_interest_charges_m,aps_pension_credits_m,ops_deferral_m,source
+2015,192.3,,,APS 2017 10-K income statement (interest on LTD 180.1 + short-term 7.4 + discount 4.8); pension inside O&M before 2018
+2016,202.6,,,APS 2017 10-K
+2017,214.2,,,APS 2017 10-K
+2018,231.4,51.2,0,APS 2020 10-K
+2019,220.2,24.5,,APS 2020 10-K; Ocotillo/SCR deferrals began (amount not stated)
+2020,233.5,57.4,,APS 2020 10-K; deferrals were $17m higher than 2019 (MD&A)
+2021,243.6,112.7,55,APS 2022 10-K; $55m of Ocotillo/SCR deferrals in 2021 ended with the 2021 order (MD&A on 2022 D&A)
+2022,262.8,98.9,0,APS 2022 10-K
+2023,323.7,41.6,0,APS 2025 10-K
+2024,360.5,49.5,0,APS 2025 10-K
+2025,379.5,13.4,0,APS 2025 10-K

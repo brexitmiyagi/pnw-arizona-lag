@@ -1,0 +1,7 @@
+year,ni_m,equity_ye_m,allowed_roe,source
+2020,,2341,,TEP XBRL StockholdersEquity
+2021,201,2531,9.15,TEP XBRL; 2020 rate order effective 1 Jan 2021 (9.15% cost of equity, TEP 2020 10-K)
+2022,217,2656,9.15,TEP XBRL
+2023,259,2849,9.28,2023 rate order effective 1 Sep 2023 at 9.55% (TEP 2023 10-K); day-weighted
+2024,289,3103.080,9.55,TEP 2025 10-K balance sheet
+2025,283,3448.547,9.55,TEP 2025 10-K (NetIncomeLoss XBRL 283)

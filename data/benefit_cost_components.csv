@@ -1,0 +1,11 @@
+period,plan,service_cost,interest_cost,expected_return,prior_service_amort,actuarial_loss_amort,net_periodic_cost,source
+2023,pension,39461,153561,-182938,0,38420,48504,PNW 2025 10-K retirement plans note ($000)
+2024,pension,43641,148643,-188651,0,41915,45548,PNW 2025 10-K
+2025,pension,44153,155121,-178793,0,46731,67212,PNW 2025 10-K
+2023,other,8567,22509,-43486,-37789,-9614,-59813,PNW 2025 10-K
+2024,other,9955,22169,-46834,-37789,-8676,-61175,PNW 2025 10-K
+2025,other,8081,20345,-48569,-1265,-11727,-33135,PNW 2025 10-K; 2014 retiree medical prior-service credits fully amortized as of 31 Jan 2025
+H1 2025,pension,22076,77560,-89396,0,23366,33606,PNW Q2 2026 10-Q
+H1 2026,pension,23783,74904,-88461,302,21596,32124,PNW Q2 2026 10-Q
+H1 2025,other,4041,10172,-24284,-1265,-5864,-17200,PNW Q2 2026 10-Q
+H1 2026,other,4377,9910,-25438,0,-5446,-16597,PNW Q2 2026 10-Q

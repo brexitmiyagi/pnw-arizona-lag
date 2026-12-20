@@ -1,0 +1,10 @@
+year,pnw_interest_net_m,pnw_om_m,acc_unadj_ye_bn,ferc_ye_bn,source
+2017,198,949,7.1,1.5,PNW XBRL InterestExpense / UtilitiesOperatingExpenseMaintenanceAndOperations; decks for rate base
+2018,218,1037,7.7,1.6,same
+2019,217,942,8.6,1.7,same
+2020,229,959,9.1,1.8,same
+2021,233,954,9.8,1.9,same
+2022,256,987,9.92,2.01,same (InterestExpenseNonoperating from 2022)
+2023,331,1059,11.2,2.11,same
+2024,377,1165,12.23,2.52,same
+2025,422,1185,13.3,2.82,same
