@@ -1,0 +1,15 @@
+window                          all 15 peers (sigma)    western 4 (sigma)   [1-day SD 0.78 / 0.87]
+  primary, day 1                 -1.27 (-1.6)        -1.08 (-1.2)
+  primary, day 2                 -1.37 (-1.8)        -0.82 (-0.9)
+  primary, one week              -1.82               -0.96
+  primary, two weeks             -2.19               -0.99
+  TEP recommendation, day 1      -0.07 (-0.1)        -0.15 (-0.2)
+  TEP recommendation, day 2      +0.91 (+1.2)        +1.00 (+1.2)
+  Q3 results day                 +2.83 (+3.6)        +2.61 (+3.0)
+  election night                 -3.87 (-5.0)        -4.85 (-5.6)
+  election, one week             -3.46               -4.48
+  results + election, one week   -0.63               -1.87
+  APS recommendation, day 1      -0.47 (-0.6)        -0.30 (-0.3)
+  APS recommendation, day 2      +1.12 (+1.4)        +1.16 (+1.3)
+all 15 peers: political discount 2.8 to 6.5 points -> PNW without it $101 to $105 (16.2x to 16.8x my 2028 EPS of $6.25)
+western 4: political discount 2.9 to 6.8 points -> PNW without it $101 to $105 (16.2x to 16.8x my 2028 EPS of $6.25)

@@ -1,0 +1,27 @@
+128 proxy combinations: correlation min 0.27, median 0.43, max 0.53
+  mean absolute error min 1.24, median 1.29, max 1.45 (timing alone 1.54)
+  share of combinations with correlation above 0.30: 98%; below 0.10: 0%
+  weakest: int17 2018, int21 2018, int24 2022-23, pen21 2019, pen24 2022 (order) -> 0.27
+  strongest: int17 2018, int21 2019-20, int24 2021, pen21 2018, pen24 2021-22 -> 0.53
+
+base case with the 2024 pension level set to 2022 as the order says: correlation 0.41, mean miss 1.33
+drop one year at a time (base case):
+  without 2018: correlation 0.28, mean miss 1.22
+  without 2019: correlation 0.52, mean miss 1.10
+  without 2020: correlation 0.36, mean miss 1.47
+  without 2021: correlation 0.38, mean miss 1.32
+  without 2022: correlation 0.69, mean miss 1.28
+  without 2023: correlation 0.41, mean miss 1.48
+  without 2024: correlation 0.36, mean miss 1.49
+  without 2025: correlation 0.33, mean miss 1.28
+2022-2025 only (one order, no deferrals): correlation 0.64, mean miss 0.95
+
+year  actual  predicted (base case)
+2018   -0.43   +1.65
+2019   -0.08   +2.88
+2020   +2.96   +3.32
+2021   +0.76   +2.17
+2022   +2.16   +0.48
+2023   +3.12   +2.86
+2024   +3.39   +3.22
+2025   +2.77   +4.45

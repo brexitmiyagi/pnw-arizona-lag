@@ -1,0 +1,13 @@
+stopped case $85.56 (15.9x); price $98.59
+  formula case at 15.90x = $99.38: implied stop probability 5%
+  formula case at 16.25x = $101.57: implied stop probability 18%
+  formula case at 16.60x = $103.76: implied stop probability 28%
+my weight 15%
+my target by stop weight (cap 5%, formula at PNW's own multiple):
+  5% -> $99 (+3.7% total return with the 3.7% yield)
+  10% -> $98 (+3.0% total return with the 3.7% yield)
+  15% -> $97 (+2.3% total return with the 3.7% yield)
+  20% -> $96 (+1.6% total return with the 3.7% yield)
+  25% -> $96 (+0.9% total return with the 3.7% yield)
+2028 net income lost if stopped: $118m
+sales sensitivity (company): +1% residential/small C&I ~$25m NI = $0.19/share in 2027; +1% large C&I ~$7m = $0.05

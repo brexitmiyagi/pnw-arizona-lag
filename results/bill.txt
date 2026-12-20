@@ -1,0 +1,4 @@
+typical 1,000 kWh bill before the case ~$136; after the ~9% change ~$148
+first update (1.5 years of plant): $145m = 2.5% of revenue -> about $3.77 a month
+later updates (1 year of plant): $92m = 1.6% of revenue -> about $2.40 a month
+for scale: UNS Gas's first annual update is about $2.25 a month on a typical home

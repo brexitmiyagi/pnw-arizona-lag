@@ -1,0 +1,3 @@
+values held fixed: intact $102.38, weakened $97.33, reversed $82.69; my reversal weight 15%
+date        PNW     implied reversal probability   event
+2026-12-18  $ 98.59     13%                        baseline at publication

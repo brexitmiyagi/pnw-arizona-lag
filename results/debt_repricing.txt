@@ -1,0 +1,9 @@
+test-year cost of debt: 3.85% (2022 test year) -> 4.25% (2024 test year)
+APS maturities 2026-2028 $550m; 2026-2030 $1,119m
+  old 2.5% -> new 5.10%, +$2,600m debt: 2028 embedded 4.59% (+34bp), ~10bp a year; 1.5-year lag ~$16m pretax, ~$0.09 a share
+  old 2.5% -> new 5.10%, +$2,900m debt: 2028 embedded 4.60% (+35bp), ~10bp a year; 1.5-year lag ~$17m pretax, ~$0.09 a share
+  old 3.0% -> new 5.50%, +$2,600m debt: 2028 embedded 4.68% (+43bp), ~12bp a year; 1.5-year lag ~$20m pretax, ~$0.11 a share
+  old 3.0% -> new 5.50%, +$2,900m debt: 2028 embedded 4.70% (+45bp), ~13bp a year; 1.5-year lag ~$21m pretax, ~$0.12 a share
+  old 3.5% -> new 6.25%, +$2,600m debt: 2028 embedded 4.87% (+62bp), ~18bp a year; 1.5-year lag ~$29m pretax, ~$0.16 a share
+  old 3.5% -> new 6.25%, +$2,900m debt: 2028 embedded 4.91% (+66bp), ~19bp a year; 1.5-year lag ~$31m pretax, ~$0.17 a share
+Coupons of the maturing notes are not disclosed individually; the 2.5%-3.5% range brackets APS's older notes (10-K range 2.20%-6.88%).

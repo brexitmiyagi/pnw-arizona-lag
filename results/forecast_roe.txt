@@ -1,0 +1,10 @@
+shortfall per point of rate base outside rates, 2022-2025: 2022 0.21, 2023 0.19, 2024 0.27, 2025 0.16
+
+2027: average adjusted rate base $13.58bn; consensus $5.61
+  formula: 8.0% outside rates -> low shortfall: 8.23% earned, EPS $5.97  average: 7.84% earned, EPS $5.76  high shortfall: 7.35% earned, EPS $5.49
+
+2028: average adjusted rate base $14.35bn; consensus $6.21
+  formula: 5.4% outside rates -> low shortfall: 8.64% earned, EPS $6.39  average: 8.38% earned, EPS $6.25  high shortfall: 8.05% earned, EPS $6.07
+  stopped: 12.9% outside rates -> low shortfall: 7.43% earned, EPS $5.73  average: 6.81% earned, EPS $5.38  high shortfall: 6.01% earned, EPS $4.94
+
+my range: 2027 $5.49-$5.97 (mid $5.76) vs consensus $5.61; 2028 $6.07-$6.39 (mid $6.25) vs $6.21

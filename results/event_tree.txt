@@ -1,0 +1,7 @@
+base: weights {'intact': 0.6, 'weakened': 0.25, 'reversed': 0.15}, value $98.17
+  UNS Gas update approved near the amount asked (by 31 Mar)  -> $ 99.40   +1.3%
+  UNS Gas update cut deeply or denied                        -> $ 95.69   -2.5%
+  Supreme Court declines RUCO's petition                     -> $ 98.76   +0.6%
+  Supreme Court enjoins retail formula rates                 -> $ 93.98   -4.3%
+  Commission opens a 40-252 proceeding on APS's mechanism    -> $ 92.99   -5.3%
+reversal case loses 16%; a position of 3.1% of a portfolio caps that loss at 0.5% of the portfolio

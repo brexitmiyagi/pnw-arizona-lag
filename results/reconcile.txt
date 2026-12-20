@@ -1,0 +1,12 @@
+year  gap, normal weather  weather (pretax $m)  weather in ROE points  gap, actual weather
+2018        -0.43                  -13               -0.23                -0.20
+2019        -0.08                  -37               -0.60                +0.52
+2020        +2.96                 +110               +1.63                +1.33
+2021        +0.76                   -4               -0.06                +0.81
+2022        +2.16                  +37               +0.53                +1.63
+2023        +3.12                  +73               +0.98                +2.15
+2024        +3.39                 +147               +1.84                +1.55
+2025        +2.77                  +21               +0.24                +2.52
+
+average gap on actual weather, 2020-2025: 1.67 points; 2022-2025: 1.96 points
+APS's own figure: about 2.00 points below authorized

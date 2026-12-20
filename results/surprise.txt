@@ -1,0 +1,8 @@
+event                                           PNW    peers  PNW-peers  sigmas   (2-day SD 1.08)
+  primary: Myers loses                         -0.21  +2.45   -2.66    -2.5
+  judge recommends TEP formula                 +2.69  +1.84   +0.85    +0.8
+  election: two Democrats win (also Q3 results) -0.36  +0.69   -1.05    -1.0
+  judge recommends APS formula                 -0.04  -0.69   +0.65    +0.6
+  APS vote (expected, for comparison)          -0.12  +1.22   -1.34    -1.2
+political surprises together: -3.70 points; regulatory recommendations together: +1.51
+if the political surprises are the market pricing formula risk, PNW without that risk is ~$102.38, 16.4x my 2028 EPS of $6.25

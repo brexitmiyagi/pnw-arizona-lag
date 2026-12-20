@@ -1,0 +1,23 @@
+1. 2027 EPS guidance midpoint between $5.55 and $5.70  [55%]
+   5%-7% off the $4.70 2024 base gives $5.44-$5.76; interest is running ahead of rate base, so I lean to the lower-middle
+2. Long-term EPS growth target kept at 5%-7% (base year may move); not raised  [70%]
+   top end already gives $6.16 for 2028 vs $6.21 consensus
+3. Rolled-forward financing plan includes at least $1.5bn of equity not yet priced  [45%]
+   the 2026-2028 plan had $80m-$280m left; capex and sales guidance rose (8%-10% sales growth)
+4. APS 2026 interest charges at least $430m (2025: $379.5m)  [80%]
+   nine months +14.9%; a high-probability call, included so the scorecard is complete
+5. UNS Gas update approved with at least a 20% cut (<= $4.86m of the $6.07m asked)  [45%]
+   new majority; Marquez Peterson voted against all three formula rates; staff kept a 50bp band elsewhere
+6. PNW trails the 15-peer basket on total return from publication to 30 April 2027  [55%]
+   two votes and a guidance reset with more downside than upside on the numbers above
+
+Scoring: each call is right or wrong; I will publish the Brier score, mean of (p - outcome)^2, across all six.
+
+Target: management's 2028 path $5.71-$6.16 less the debt-cost lag $0.09-$0.17 = $5.54-$6.07, midpoint $5.81
+  at PNW's 15.9x: $92 (range $88-$97); without the lag adjustment $94
+10-year sensitivity, holding PNW's earnings-yield spread over the 10-year at 1.30 points (an assumption):
+  10-year 4.48% -> 17.3x -> $100
+  10-year 4.98% -> 15.9x -> $92
+  10-year 5.48% -> 14.8x -> $86
+price $98.59; dividend yield 3.8%
+Company 2026-2028 funding (September deck): capital ~$8.0bn = cash from operations net of dividends ~$3.8bn + APS debt $2.6-$2.9bn + PNW debt $0.30-$0.35bn + PNW equity $1.0-$1.2bn (midpoints sum to $7.97bn)

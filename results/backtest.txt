@@ -1,0 +1,14 @@
+adjusted/unadjusted ratio by order: 2017 1.024, 2021 0.972, 2024 0.981
+
+year  outside rates  retail ROE  allowed  shortfall  timing says  timing explains
+2018      10.3%      10.43%    10.00%   -0.43     1.65          nan%
+2019      18.5%      10.08%    10.00%   -0.08     2.98          nan%
+2020      25.0%       7.04%    10.00%   +2.96     4.02          136%
+2021      27.8%       9.13%     9.89%   +0.76     4.48          591%
+2022      10.2%       6.54%     8.70%   +2.16     1.68           78%
+2023      16.2%       5.78%     8.90%   +3.12     2.66           85%
+2024      12.5%       6.04%     9.43%   +3.39     2.15           63%
+2025      17.3%       6.78%     9.55%   +2.77     2.99          108%
+
+across 8 years: shortfall vs timing, correlation 0.04, slope 0.06 (shortfall points per point of timing), intercept +1.67
+average shortfall 1.83 points, average timing prediction 2.82 points -> timing explains 154% on average

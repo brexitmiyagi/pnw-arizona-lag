@@ -1,0 +1,8 @@
+formula decision               2-day vs peers   ~20-day vs peers
+  formula policy statement        +0.7             -3.3
+  UNS Gas formula approved        -0.5             +1.0
+  TEP formula approved            +0.5             -1.0
+  APS formula approved            -1.3             -1.3
+  total                           -0.6             -4.6
+before the election (policy + UNS Gas), when nothing threatened the formula: +0.3 points over the 2-day windows
+election and Q3 results: -1.0 (2-day), -3.1 (~20-day)

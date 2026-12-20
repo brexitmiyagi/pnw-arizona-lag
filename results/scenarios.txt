@@ -1,0 +1,13 @@
+intact:   2028 EPS $6.25 x 16.4x = $102.38  (weight 60%)
+weakened: no added plant in later updates, 2.7 more points of rate base outside rates in 2029, ~$45m or $0.32 a share -> $97.33  (weight 25%)
+reversed: 2028 EPS $5.38 x 15.4x = $82.69 (-16% vs price)  (weight 15%)
+target $98.17 vs $98.59: price -0.4%, total with 3.7% yield +3.3%
+holding the weakened weight at 25%, the price implies a 13% chance of reversal (mine 15%)
+intact value if PNW only holds today's multiple / re-rates to the 16.6x peer median: $99 / $104
+intact value range from surprise_robust.py: about $101 to $105; I use the 16.4x central reading
+levels: buy below ~$92 (10% expected total return); trim above ~$102 (price assumes no political risk)
+  reversal weight 5% -> $100
+  reversal weight 10% -> $99
+  reversal weight 15% -> $98
+  reversal weight 20% -> $97
+  reversal weight 25% -> $96

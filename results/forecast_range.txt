@@ -1,0 +1,12 @@
+k fitted on 2025 alone: 1.05; backtest 2022-2025 range 0.91-2.05 across two basis assumptions, central ~1.2
+k 1.0: approved 2026:$4.66 2027:$5.92 2028:$6.36 | capped 2026:$4.66 2027:$5.92 2028:$6.24 | stopped 2026:$4.66 2027:$5.92 2028:$5.65
+k 1.2: approved 2026:$4.29 2027:$5.77 2028:$6.26 | capped 2026:$4.29 2027:$5.77 2028:$6.11 | stopped 2026:$4.29 2027:$5.77 2028:$5.40
+k 1.5: approved 2026:$3.74 2027:$5.54 2028:$6.11 | capped 2026:$3.74 2027:$5.54 2028:$5.92 | stopped 2026:$3.74 2027:$5.54 2028:$5.03
+Street: 2026:$5.02 2027:$5.61 2028:$6.21
+  k 1.0: scenario-weighted 2028 $6.12; 2027 $5.92
+  k 1.2: scenario-weighted 2028 $5.97; 2027 $5.77
+  k 1.5: scenario-weighted 2028 $5.75; 2027 $5.54
+
+The 2026 column is the warning: k above 1.0 puts normal-weather 2026 far below the ~$4.67 that guidance implies,
+while the 2022-2024 backtest prefers k above 1.0. The model is not stable enough to publish an EPS call.
+2028 span used in the note: $5.75 (-7%) to $6.36 (+2%) vs Street $6.21

@@ -1,0 +1,10 @@
+period    pension non-service  other non-service  total ($m; negative is a credit)  of which retiree-medical prior-service credit
+2023             +9.0              -68.4              -59.3                            -37.8
+2024             +1.9              -71.1              -69.2                            -37.8
+2025            +23.1              -41.2              -18.2                             -1.3
+H1 2025         +11.5              -21.2               -9.7                             -1.3
+H1 2026          +8.3              -21.0              -12.6                             +0.0
+
+2025 vs 2024: credits fell $51.1m; the end of the 2014 prior-service credit accounts for $36.5m of it
+That credit was scheduled: amortised since 2015 and fully amortised as of 31 January 2025 (10-K). The 2024 order set
+benefit cost at calendar 2022, while the credit was still being amortised.

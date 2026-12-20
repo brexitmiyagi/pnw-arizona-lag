@@ -1,0 +1,7 @@
+management 2028 path $5.71-$6.16, midpoint $5.94; debt lag $0.13
+  formula runs as approved       p=60%  EPS $5.81 x 15.9x = $92   (base case at today's multiple)
+  capped under A.R.S. 40-252     p=30%  EPS $5.68 x 15.9x = $90   (Entergy Arkansas shows a revenue cap binding every year)
+  formula stopped or reversed    p=10%  EPS $5.06 x 14.8x = $75   (back to rate cases, multiple at the 10-year +50bp level)
+probability-weighted target: $90 vs price $98.59; total return with a 3.7% yield -5.1%
+upside case: formula uncapped and the discount to peers closes, ($6.16 - $0.09) x 16.6x = $101
+downside case: formula stopped, $5.06 x 14.8x = $75

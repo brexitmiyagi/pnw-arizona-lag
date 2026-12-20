@@ -1,0 +1,7 @@
+formula runs as approved     p=80%  2028 EPS $6.25 x 15.9x = $99
+tight cap (2% of revenue)    p=5%  2028 EPS $6.08 x 15.9x = $97
+formula stopped or reversed  p=15%  2028 EPS $5.38 x 15.9x = $86
+first update needs ~$145m; a 4% cap allows ~$228m (does not bind), a 2% cap ~$114m
+probability-weighted target $97 vs $98.59; price return -1.4%, with the 3.7% yield +2.3%
+formula-stopped value alone: $86 (-13% vs price)
+buy below ~$91 (10% expected total return); trim above ~$99 (the price of the formula surviving, with nothing for the stop risk)

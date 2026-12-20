@@ -1,0 +1,2 @@
+Nasdaq: PNW 2026-28 10.8% (rank 2, leader ETR 14.7%, next after PNW XEL 10.0%); 2027-28 9.75% (rank 5); 2028 P/E 15.9x; cheaper: CMS, DTE, XEL, POR; peer line ex POR 16.0 + 0.09g, R^2 0.08, PNW gap -1.0 turns
+Seeking Alpha: PNW 2026-28 11.2% (rank 2, leader ETR 14.8%, next after PNW XEL 10.4%); 2027-28 10.70% (rank 3); 2028 P/E 15.9x; cheaper: XEL, CMS, POR, DTE; peer line ex POR 15.8 + 0.11g, R^2 0.10, PNW gap -1.1 turns

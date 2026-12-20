@@ -1,0 +1,21 @@
+ticker  EPS growth 2026-29 (consensus, a year)   2028 P/E   P/E the line predicts   residual
+  ETR         13.8%                           17.8x        16.9x               +0.8
+  IDA         10.9%                           17.4x        16.6x               +0.7
+  WEC          9.5%                           17.3x        16.5x               +0.9
+  LNT          9.4%                           17.2x        16.4x               +0.8
+  XEL          9.3%                           15.6x        16.4x               -0.9
+  AEE          8.7%                           16.8x        16.4x               +0.4
+  PNW          8.5%                           15.9x        16.3x               -0.4
+  AEP          8.4%                           16.3x        16.3x               +0.0
+  POR          8.4%                           11.8x        16.3x               -4.5
+  CMS          8.3%                           15.2x        16.3x               -1.1
+  DUK          7.1%                           16.3x        16.2x               +0.1
+  DTE          7.0%                           15.6x        16.2x               -0.5
+  ED           6.9%                           16.6x        16.2x               +0.4
+  SO           6.8%                           17.1x        16.1x               +0.9
+  EVRG         6.4%                           16.6x        16.1x               +0.5
+  OGE          4.9%                           17.3x        15.9x               +1.4
+peers only: P/E = 15.4 + 0.11 x growth, R^2 0.03, residual SD 1.49
+PNW off a weather-normal 2026 ($4.59, removing ~$0.45 of weather): growth 11.9% a year; the line predicts 16.7x vs 15.9x actual, residual -0.8 (-0.5 SD)
+without POR (a -4.5 outlier): P/E = 15.7 + 0.11 x growth, R^2 0.11, residual SD 0.75; PNW weather-normal predicted 17.1x, residual -1.1 (-1.5 SD)
+PNW vs ETR: growth 11.9% (weather-normal) vs 13.8%; multiple 15.9x vs 17.8x; PNW at ETR's multiple would be $110

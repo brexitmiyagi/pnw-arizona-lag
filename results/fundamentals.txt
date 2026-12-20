@@ -1,0 +1,6 @@
+dividend $3.70 a year (last raise 1.6%); payout on my 2027 EPS $5.76: 64%
+2028 dividend at the same raise ~$3.76: payout 60% if the formula holds, 70% if reversed
+2025 cash from operations $1,805m / total debt $10,563m = 17.1% (my simple version, not an agency's adjusted metric)
+a reversal's ~$118m of lost 2028 net income is ~1.1 points of that ratio on 2025 debt
+per $1bn of new rate base: $524m of equity = 5.3m shares at $98.59; $50m of net income at 9.50%
+  2028 EPS $6.25 -> $6.37 (+1.9%) if it earns the full return; upfront customer cash, as TSMC's contract provides, reduces the equity needed

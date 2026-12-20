@@ -1,0 +1,25 @@
+2025, piece by piece (weather taken out)
+  APS net income $667.3m less 2025 weather $15.8m after tax (deck: $21m pretax vs normal)
+  FERC: average rate base $2.64bn x 52.28% equity x 10.75% = $148.4m
+  AFUDC equity $61.1m on average CWIP $1.62bn (3.77%)
+  ACC retail: $442.0m on $6,223m of equity (adjusted base $11.98bn x 51.93%) = 7.10% vs 9.55%
+  equity check: ACC $6.22bn + FERC $1.38bn + CWIP ~$0.84bn = $8.45bn vs APS average book equity $8.58bn
+  rates in 2025 rest on $10.36bn (plant to mid-2023) vs $11.98bn average: 13.5% outside rates
+  pure timing arithmetic says 2.34 points; actual 2.45 -> k = 1.05
+  (k near 1 means the timing alone explains the 2025 retail shortfall, with no room for offsets)
+
+out-of-sample 2026 (normal weather): EPS $4.58; ACC retail ROE 6.05%
+  against guidance $5.05-$5.25 less ~$0.48 of weather = ~$4.67, and the original weather-normalized guidance of $4.55-$4.75
+
+ACC retail earned ROE by design, steady state at the deck's growth (k as fitted):
+  approved 2027: 8.07%  2028: 8.54%  2029: 8.54%  2030: 8.54%
+  asked    2027: 8.07%  2028: 9.34%  2029: 9.34%  2030: 9.34%
+
+EPS by case (sourced share count):
+  approved 2026 $4.58  2027 $5.89  2028 $6.34  2029 $6.57  2030 $6.83
+  capped   2026 $4.58  2027 $5.89  2028 $6.21  2029 $6.53  2030 $6.83
+  stopped  2026 $4.58  2027 $5.89  2028 $5.59  2029 $5.34  2030 $6.56
+  asked    2026 $4.58  2027 $5.89  2028 $6.78  2029 $7.02  2030 $7.29
+  Street   2026 $5.02  2027 $5.61  2028 $6.21  2029 $6.70  2030 $7.17
+
+2028 approved, pieces: ACC $641m (8.54%), FERC $212m, AFUDC $103m, holdco -$96m, shares 135.8m

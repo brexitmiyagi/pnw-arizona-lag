@@ -1,0 +1,6 @@
+unseen pretax costs $  0m -> 2027 EPS $6.45  (consensus $5.61)
+unseen pretax costs $ 50m -> 2027 EPS $6.16  (consensus $5.61)
+unseen pretax costs $ 75m -> 2027 EPS $6.01  (consensus $5.61)
+unseen pretax costs $100m -> 2027 EPS $5.87  (consensus $5.61)
+unseen pretax costs $118m -> 2027 EPS $5.76  (consensus $5.61)
+unseen pretax costs $144m -> 2027 EPS $5.61  (consensus $5.61)

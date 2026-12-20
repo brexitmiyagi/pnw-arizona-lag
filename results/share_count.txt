@@ -1,0 +1,10 @@
+outstanding 28 Oct 2026: 121.2m
+signed forwards: Feb 2024 remainder 4.43m, 2024 ATM 0.55m, 2025 ATM 1.65m, 2026 ATM 8.45m, Oct 2026 forward ~0.91m
+  total signed 16.0m shares; deck plan 2026-2028 $1000m-$1200m with ~$920m priced
+year-end shares: 2026: 127.0m, 2027: 132.1m, 2028: 139.0m
+average shares, sourced path (unpriced plan $80m-$280m; $400m a year after 2028 is my assumption):
+  2026: 121.4m (121.4-121.4)  first draft used 121.4m  difference +0.0%
+  2027: 128.8m (128.8-128.8)  first draft used 133.0m  difference +3.2%
+  2028: 135.8m (135.3-136.3)  first draft used 140.0m  difference +3.1%
+  2029: 141.0m (140.0-142.1)  first draft used 144.0m  difference +2.1%
+  2030: 145.1m (144.1-146.1)  first draft used 148.0m  difference +2.0%

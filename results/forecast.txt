@@ -1,0 +1,16 @@
+2026 base: $4.65 x 121.4m shares = $565m
+2026 costs (2025 x nine-month growth): interest_charges $436m, depreciation_amortization $965m, operations_maintenance $1133m, taxes_other_than_income $241m
+first formula update: covered rate base $12.50bn -> $13.58bn, x 11.9% revenue per $ + debt cost reset $16m = $145m a year
+a 4% revenue cap on ~$5,710m would allow $228m; a 2% cap $114m
+
+low: margin growth 1.0%, costs +$166m (2027) +$179m (2028) pretax
+  2027 EPS $6.00 (128.8m shares)   2028 EPS $5.93 with the formula, $5.13 if it is stopped (135.8m shares)
+
+central: margin growth 2.5%, costs +$134m (2027) +$142m (2028) pretax
+  2027 EPS $6.45 (128.8m shares)   2028 EPS $6.81 with the formula, $6.01 if it is stopped (135.8m shares)
+
+high: margin growth 4.0%, costs +$102m (2027) +$107m (2028) pretax
+  2027 EPS $6.90 (128.8m shares)   2028 EPS $7.70 with the formula, $6.90 if it is stopped (135.8m shares)
+
+consensus 2027 $5.61, 2028 $6.21
+management's 5%-7% path off $4.70: 2027 $5.44-$5.76, 2028 $5.71-$6.16
